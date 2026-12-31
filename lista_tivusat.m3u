@@ -74,7 +74,7 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUser
 #EXTINF:-1 tvg-id="TGCom24.it" tvg-chno="25" tvg-name="TGCom 24" tvg-logo="https://i.imgur.com/xautVD8.png" group-title="Tivùsat",TGCom 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="RaiScuola.it" tvg-chno="26" tvg-name="Italiana Powered by Rai" tvg-logo="https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/TVL/raiscuola.png" group-title="Tivùsat",Italiana Powered by Rai
+#EXTINF:-1 tvg-id="RaiScuola.it" tvg-chno="26" tvg-name="Italiana Powered by Rai" tvg-logo="https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/TVL/raiscuola.png" group-title="Tivùsat",Italiana Powered by Rai
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=raiplayappletv
 #EXTINF:-1 tvg-id="27Twentyseven.it" tvg-chno="27" tvg-name="Twentyseven" tvg-logo="https://i.imgur.com/y2PdPCK.png" group-title="Tivùsat",Twentyseven
@@ -125,7 +125,7 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=7&forc
 #EXTINF:-1 tvg-id="RaiYoyo.it" tvg-chno="43" tvg-name="Rai Yoyo" tvg-logo="https://i.imgur.com/DRSa3ys.png" group-title="Tivùsat",Rai Yoyo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=rainet/4.0.5
-#EXTINF:-1 tvg-id="Frisbee.it" tvg-chno="44" tvg-name="Frisbee" tvg-logo="https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/TVL/frisbee.png" group-title="Digitale terrestre",Frisbee
+#EXTINF:-1 tvg-id="Frisbee.it" tvg-chno="44" tvg-name="Frisbee" tvg-logo="https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/TVL/frisbee.png" group-title="Digitale terrestre",Frisbee
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://live02-seg.msf.cdn.mediaset.net/live/ch-fk/fk-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="BoingPlus.it" tvg-chno="45" tvg-name="Boing Plus" tvg-logo="" group-title="Digitale terrestre",Boing Plus
@@ -341,7 +341,7 @@ https://stream.paroledivita.org/bejoy.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="454" tvg-name="Parole di Vita" tvg-logo="https://i.imgur.com/M9mIiZD.png" group-title="Tivùsat - locali e altri",Parole di Vita
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://stream.paroledivita.org/paroledivita.m3u8
-#EXTINF:-1 tvg-id="AUTOMOTO.it" tvg-chno="510" tvg-name="AutoMoto" tvg-logo="https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/TVL/automoto.png" group-title="Digitale terrestre",AutoMoto
+#EXTINF:-1 tvg-id="AUTOMOTO.it" tvg-chno="510" tvg-name="AutoMoto" tvg-logo="https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/TVL/automoto.png" group-title="Digitale terrestre",AutoMoto
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://3f70a96a11dd4da88ee87c52fdd0521c.msvdn.net/live/S75749031/EYqrcmlFWlJD/manifest.mpd
 #EXTINF:-1 tvg-id="TRMh24.it" tvg-chno="519" tvg-name="TRM h24" tvg-logo="https://i.imgur.com/d47CdYU.png" group-title="Tivùsat - locali e altri",TRM h24
@@ -353,7 +353,7 @@ https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/smil:ch-01.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="Sportitalia.it" tvg-chno="560" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Digitale terrestre",Sportitalia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="DonnaTV.it" tvg-chno="562" tvg-name="Donna TV" tvg-logo="https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/TVL/donnatv.png" group-title="Digitale terrestre",Donna TV
+#EXTINF:-1 tvg-id="DonnaTV.it" tvg-chno="562" tvg-name="Donna TV" tvg-logo="https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/TVL/donnatv.png" group-title="Digitale terrestre",Donna TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://5f11919dca3bd.streamlock.net/donnatv/_definst_/donnatv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-chno="565" tvg-name="Alma TV" tvg-logo="https://i.imgur.com/Y8JiDwN.png" group-title="Digitale terrestre",Alma TV
@@ -401,7 +401,7 @@ http://102.129.186.182:81/cacciapesca/index.m3u8
 #EXTINF:-1 tvg-id="TeleTicino.ch" tvg-chno="901" tvg-name="TeleTicino" tvg-logo="https://i.imgur.com/zm2ruqz.png" group-title="Svizzera italiana",TeleTicino
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
-#EXTINF:-1 tvg-id="K2.it" tvg-chno="1041" tvg-name="K2" tvg-logo="https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/TVL/k2.png" group-title="Digitale terrestre",K2
+#EXTINF:-1 tvg-id="K2.it" tvg-chno="1041" tvg-name="K2" tvg-logo="https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/TVL/k2.png" group-title="Digitale terrestre",K2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://live02-seg.msf.cdn.mediaset.net/live/ch-2k/2k-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Sky.TG24.it" tvg-chno="1050" tvg-name="Sky TG24" tvg-logo="https://i.imgur.com/q4d3Dah.png" group-title="Digitale terrestre",Sky TG24
